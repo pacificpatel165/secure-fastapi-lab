@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=9,<10
+httpx>=0.29,<1
+bandit
+pip-audit
